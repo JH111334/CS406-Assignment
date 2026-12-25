@@ -19,7 +19,7 @@ Cài thư viện bằng `python -m pip install -r requirements.in`. Mở noteboo
 - **BTTH3** chạy `streamlit run app.py` từ `BTTH3` để tải ảnh lên và so sánh các bộ lọc.
 - **BTTH4** dùng `KeyFacialPoints.csv` của học phần đặt trong `BTTH4`. [COREMODULES](BTTH4/COREMODULES.ipynb) chứa các hàm chính. [Kết quả](BTTH4/%C4%90%E1%BB%81%20b%C3%A0i/Results/Results.md) gồm bốn thí nghiệm và đánh giá trên 428 ảnh test.
 
-Bản đề BTTH1 giữ câu hỏi từ bốn notebook thực hành. Bản đề BTTH4 khôi phục từ các ô văn bản và code mẫu đã lưu, thiếu bảy hình nhúng gốc.
+Bản đề BTTH1 giữ câu hỏi từ bốn notebook thực hành. [Đề BTTH4](BTTH4/%C4%90%E1%BB%81%20b%C3%A0i/KeyFacialPointsDetection-Minitask.ipynb) gồm 82 ô với 7 hình nhúng gốc.
 
 ## BTTH5 · Phát hiện đeo khẩu trang
 
