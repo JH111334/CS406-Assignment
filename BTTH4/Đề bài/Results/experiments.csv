@@ -1,0 +1,5 @@
+name,no_pool_stage3,extra_stage,batch_size,val_fraction,epochs,parameters,val_rmse_px
+baseline,False,False,64,0.05,6,18016286,2.3941344388214967
+no_pool,True,False,64,0.05,6,62056478,10.18755466937977
+extra_stage,False,True,64,0.05,6,17585694,3.2989547461267468
+batch128_val10,False,False,128,0.1,6,18016286,4.893434735078187

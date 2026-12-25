@@ -1,0 +1,2 @@
+architecture,seed,batch_size,max_epochs,epochs_run,best_epoch,train_original,train_augmented,validation_original,test_original,parameters
+sample,42,256,100,100,77,1626,8130,86,428,18016286

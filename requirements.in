@@ -1,0 +1,12 @@
+ipykernel
+matplotlib
+numpy
+opencv-python
+pandas
+Pillow
+scikit-learn
+scipy
+streamlit>=1.50
+tensorflow==2.21.0
+torch
+ultralytics==8.4.60
